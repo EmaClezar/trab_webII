@@ -23,7 +23,7 @@ const router = express.Router();
  *             type: object
  *             required: [email, password]
  *             properties:
- *               email: { type: string, example: admin@unesc.br }
+ *               email: { type: string }
  *               password: { type: string }
  *     responses:
  *       200:
