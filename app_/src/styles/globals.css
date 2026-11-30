@@ -1,0 +1,87 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background: #eef3ef;
+  color: #1d2a22;
+}
+a { color: #2f7d4f; text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1 { margin: 0; font-size: 1.6rem; }
+.muted { color: #5b6b61; }
+
+/* navegação */
+.nav {
+  display: flex; align-items: center; gap: 24px; flex-wrap: wrap;
+  padding: 12px 24px; background: #234533; color: #fff;
+}
+.nav-brand { font-weight: 700; font-size: 1.05rem; }
+.nav-links { display: flex; gap: 6px; flex: 1; flex-wrap: wrap; }
+.nav-links a { color: #d6e6dc; padding: 6px 12px; border-radius: 6px; }
+.nav-links a:hover { background: rgba(255,255,255,.12); text-decoration: none; }
+.nav-links a.active { background: #3f8f5d; color: #fff; }
+
+.container { max-width: 1100px; margin: 24px auto; padding: 0 16px; }
+.page-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; gap: 12px; flex-wrap: wrap; }
+
+.card { background: #fff; border-radius: 10px; padding: 20px; box-shadow: 0 1px 4px rgba(0,0,0,.08); margin-bottom: 16px; }
+
+/* botões */
+.btn {
+  display: inline-block; border: 1px solid #2f7d4f; background: #2f7d4f; color: #fff;
+  padding: 8px 16px; border-radius: 6px; cursor: pointer; font-size: .95rem;
+}
+.btn:hover { background: #276b44; text-decoration: none; }
+.btn:disabled { opacity: .6; cursor: not-allowed; }
+.btn-outline { background: transparent; color: #2f7d4f; }
+.nav .btn-outline { color: #fff; border-color: #8fb9a0; }
+.btn-outline:hover { background: rgba(47,125,79,.1); }
+.btn-danger { background: #c0392b; border-color: #c0392b; }
+.btn-danger:hover { background: #a53125; }
+.btn-block { width: 100%; }
+
+/* alertas */
+.alert { padding: 10px 14px; border-radius: 6px; margin: 0 0 14px; }
+.alert-error { background: #fdecea; color: #a5281b; border: 1px solid #f5c6c0; }
+.alert-warn { background: #fff6e0; color: #7a5a00; border: 1px solid #f0dca0; }
+
+/* formulários */
+.form, .filters { display: grid; gap: 14px; }
+.field { display: flex; flex-direction: column; gap: 4px; }
+.field-check { flex-direction: row; align-items: center; gap: 10px; }
+.field label, .filters label { font-weight: 600; font-size: .9rem; display: flex; flex-direction: column; gap: 4px; }
+.field-check label { flex-direction: row; }
+.field small { color: #5b6b61; }
+input, select, textarea {
+  padding: 8px 10px; border: 1px solid #c3d0c8; border-radius: 6px; font: inherit; background: #fff; width: 100%;
+}
+input[type='checkbox'] { width: auto; }
+input:focus, select:focus, textarea:focus { outline: 2px solid #9fd1b3; border-color: #2f7d4f; }
+.form-actions, .filters-actions { display: flex; gap: 10px; align-items: flex-end; flex-wrap: wrap; margin-top: 4px; }
+.filters { grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); align-items: end; }
+
+/* tabela */
+.table-wrap { padding: 0; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid #e4ece7; font-size: .93rem; }
+th { background: #f4f8f5; font-size: .82rem; text-transform: uppercase; letter-spacing: .03em; color: #4a5c51; }
+tr:last-child td { border-bottom: none; }
+.actions { display: flex; gap: 12px; white-space: nowrap; }
+.danger { color: #c0392b; }
+
+/* detalhes */
+.details { margin: 0 0 16px; display: grid; gap: 12px; }
+.details dt { font-size: .8rem; text-transform: uppercase; color: #5b6b61; }
+.details dd { margin: 2px 0 0; font-size: 1.02rem; }
+
+/* painel */
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 14px; }
+.menu-card { display: flex; flex-direction: column; gap: 6px; color: inherit; margin: 0; }
+.menu-card strong { font-size: 1.1rem; color: #234533; }
+.menu-card span { color: #5b6b61; font-size: .9rem; }
+.menu-card:hover { text-decoration: none; box-shadow: 0 3px 10px rgba(0,0,0,.14); }
+
+/* login */
+.login-wrap { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 16px; }
+.login-card { width: 100%; max-width: 380px; display: grid; gap: 12px; }
+.login-card h1 { font-size: 1.4rem; }
